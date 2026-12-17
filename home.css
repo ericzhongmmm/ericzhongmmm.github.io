@@ -1,2 +1,4 @@
 [hidden]{display:none!important}
 .watch-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+
+.watch-heading nav{display:flex;flex-wrap:wrap;gap:10px 22px}
