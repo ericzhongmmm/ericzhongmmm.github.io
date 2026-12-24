@@ -1,0 +1,93 @@
+html { scroll-behavior: smooth }
+#inquiries { scroll-margin-top: 1rem }
+.introduction, .pair {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 1.12fr 1fr;
+  gap: clamp(40px, 6vw, 85px);
+  padding-block: clamp(42px, 5vw, 78px);
+}
+.label {
+  color: var(--brown);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.label span { margin-inline: .4em; color: #aa866b }
+h1 { letter-spacing: -.064em; font-size: clamp(58px, 7.5vw, 100px); line-height: .94; margin: .23em 0 .38em }
+h1 span { position: relative }
+h1 svg { position: absolute; left: .01em; bottom: -.045em; width: 100%; height: .16em; color: var(--brown) }
+.hello p:not(.label), .pair p:not(.label, #status) {
+  font-size: clamp(17px, 1.5vw, 20px);
+  line-height: 1.5;
+  max-width: 45ch;
+}
+.hello p:not(.label) { color: var(--muted); max-width: 41ch }
+p + p { margin-top: .78em }
+.actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 28px }
+.primary, .underlined, .address { font: inherit; font-size: 15px; font-weight: 700 }
+.primary { display: inline-flex; align-items: center; gap: 14px; padding: 12px 18px; background: var(--navy); color: var(--paper); border-radius: 4px }
+.primary:hover { background: #274461; text-decoration: none }
+.primary span { font-size: 19px; line-height: 1 }
+.underlined, .story a, .address { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px }
+.underlined:hover, .story a:hover, .address:hover { text-decoration-thickness: 2px }
+.video { display: block; position: relative; overflow: hidden; border-radius: 4px; background: var(--linen); aspect-ratio: 1 / 1 }
+.video img { display: block; width: 100%; height: 100%; object-fit: cover }
+.portrait { aspect-ratio: .91 }
+.portrait img { object-position: 50% 4% }
+.pasta img { object-position: 50% 32% }
+.caption { display: flex; align-items: center; gap: 12px; position: absolute; inset: auto 0 0; padding: 80px 18px 18px; color: white; background: linear-gradient(transparent, rgba(10,25,42,.82)); font-size: 14px; font-weight: 700 }
+.play { width: 40px; height: 40px; border-radius: 50%; background: var(--paper); flex: none; display: grid; place-items: center }
+.play::before { content: ""; margin-left: 3px; border-block: 7px solid transparent; border-left: 11px solid var(--navy) }
+.video:hover .play { background: #ffda9b }
+.video:hover { text-decoration: none }
+.samples { padding-block: clamp(34px, 4vw, 60px) clamp(48px, 6vw, 84px); border-top: 1px solid var(--line) }
+.section-heading, footer, footer nav { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap }
+.section-heading h2 { font-size: clamp(32px, 4vw, 54px) }
+.note { color: var(--muted); margin: 12px 0 28px; font-size: 15px }
+.examples { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px }
+article { display: flex; flex-direction: column }
+h3 { font-size: clamp(23px, 2.2vw, 29px); letter-spacing: -.045em; margin: 20px 0 8px; line-height: 1.1 }
+article p { margin-bottom: 16px; color: var(--muted) }
+article .underlined { margin-top: auto; align-self: start }
+.series { background: var(--linen) }
+.pair { align-items: start }
+.pair h2 { font-size: clamp(46px, 5.5vw, 78px); line-height: .99; margin-top: .28em; letter-spacing: -.058em }
+.contact { background: var(--navy); color: var(--paper) }
+.contact .label, #status { color: #f1d5ad }
+.contact .primary { background: var(--paper); color: var(--navy) }
+.contact .primary:hover { background: #f1d5ad }
+.contact :focus-visible { outline: 3px solid #f1d5ad; outline-offset: 5px }
+.address { font-size: clamp(17px, 1.7vw, 22px); display: inline-block; margin-top: 22px }
+button { padding: 8px 0; color: inherit; background: none; border: none; cursor: pointer }
+#status:not(:empty) { margin-top: 14px; font-size: 14px }
+textarea { display: block; margin-top: 20px; width: 100%; padding: 12px; border: 0; font: inherit }
+footer { padding-block: 28px; font-size: 14px }
+footer .wordmark { font-weight: 800; letter-spacing: -.07em; font-size: 22px }
+footer nav { gap: 22px }
+@media (max-width: 900px) {
+  .introduction, .pair { gap: 32px; grid-template-columns: 1fr 1fr }
+  .portrait { aspect-ratio: .74 }
+  .examples { gap: 18px }
+  .actions { row-gap: 14px; margin-top: 20px }
+}
+@media (max-width: 760px) {
+  .introduction, .pair, .examples { grid-template-columns: minmax(0,1fr); gap: 30px }
+  .introduction, .pair { padding-block: 36px }
+  .hello p:not(.label), .pair p:not(.label, #status) { max-width: 54ch }
+  h1 { font-size: clamp(50px, 14vw, 84px) }
+  .portrait { aspect-ratio: .98 }
+  .examples { gap: 38px }
+  .examples .video { aspect-ratio: 1.16 }
+  .examples .pasta { aspect-ratio: 1 }
+  h3 { font-size: 26px; margin-top: 16px }
+  .caption { font-size: 13px; padding: 70px 14px 14px }
+  .label { font-size: 11px; letter-spacing: .075em }
+  .note, .section-heading a { font-size: 14px }
+  .pair { gap: 23px }
+  .pair h2 br { display: none }
+  .pair h2 { font-size: clamp(31px, 8.4vw, 48px) }
+  .address { margin-top: 16px }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }

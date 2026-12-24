@@ -2,3 +2,13 @@
 .watch-heading{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
 
 .watch-heading nav{display:flex;flex-wrap:wrap;gap:10px 22px}
+.follow-heading p a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:870px){
+  .header-inner{grid-template-columns:1fr auto;gap:0 12px;padding-top:14px}
+  .header-follow{grid-column:2;grid-row:1}
+  .site-nav{grid-column:1/-1;justify-content:center;gap:clamp(12px,4vw,26px)}
+}
+@media(max-width:420px){
+  .site-nav{font-size:13px;gap:0;justify-content:space-between;flex-wrap:wrap}
+  .header-inner{column-gap:6px}
+}

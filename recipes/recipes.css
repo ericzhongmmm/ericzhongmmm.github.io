@@ -89,3 +89,9 @@ h2{font-size:clamp(25px,3.2vw,42px);letter-spacing:-.056em}
  .bar a{font-size:13px}
  .bar .wordmark{font-size:19px}
 }
+/* Let the shared navigation wrap below the wordmark on narrow screens. */
+@media(max-width:550px){
+  header.site-bar .bar{flex-wrap:wrap;gap:8px 14px;padding-block:12px}
+  header.site-bar nav{flex-wrap:wrap;gap:6px 16px}
+  header.site-bar nav a{padding-block:4px}
+}
